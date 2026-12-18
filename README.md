@@ -15,6 +15,7 @@ currently learning:
 - python
 - java
 - dart/flutter
+- matlab
 
 next on the list:
 - rust
