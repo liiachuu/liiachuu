@@ -23,9 +23,10 @@ next on the list:
 
 working on:  
 - [GluckBot](https://github.com/Willibald-Gluck-Gymnasium/gluck-bot)
-- introductory academic research paper in logic‑game development
-#
 
+finished:
+- introductory academic research paper in logic‑game development
+- #
 </div>
 
 ```
