@@ -26,7 +26,7 @@ working on:
 
 finished:
 - introductory academic research paper in logic‑game development
-- #
+#
 </div>
 
 ```
